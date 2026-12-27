@@ -1,0 +1,14 @@
+/* Paste into Joplin's userchrome.css (Tools > Options > Appearance > Show Advanced Settings), then restart. */
+/* Selector assumes the toolbar button carries the command label as its title; adjust if the icon does not change. */
+[title^="Toggle code block"] i,
+[title^="Toggle code block"] .fa-file-code {
+	display: inline-block;
+	width: 1.4em;
+	height: 1.4em;
+	font-size: inherit;
+	background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='90 200 590 380' fill='none' stroke='%23888' stroke-width='36' stroke-linecap='round' stroke-linejoin='round'><path d='M250 255 L128 383 L250 511'/><path d='M518 255 L640 383 L518 511'/><path d='M285 355 L315 385 M375 355 L405 385 M455 355 L485 385'/></svg>") center / contain no-repeat;
+}
+
+[title^="Toggle code block"] i::before {
+	content: none;
+}
